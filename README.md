@@ -399,3 +399,78 @@ A distribuição Windows é gerada por meio do PyInstaller.
 - O projeto possui preocupação explícita com distribuição, operação, segurança e manutenção.
 
 ---
+
+## Em evolução
+
+O Boxio continua em desenvolvimento e possui frentes de evolução planejadas ou em fase de implementação, incluindo:
+
+- distribuição centralizada de novas versões;
+- atualização automática com verificação de integridade e estratégia de rollback;
+- armazenamento externo e seguro dos históricos removidos do banco operacional;
+- processo controlado de restauração de históricos;
+- política formal de retenção de backups;
+- expansão da arquitetura multiempresa para novas organizações;
+- evolução contínua de indicadores, relatórios e automações operacionais.
+
+> Itens ainda em implantação são apresentados como evolução do projeto e não como funcionalidades concluídas em produção.
+
+---
+
+## Competências demonstradas pelo projeto
+
+### Desenvolvimento de software
+
+- Python.
+- PySide6 / Qt.
+- PostgreSQL.
+- SQLAlchemy e Psycopg.
+- SQLite.
+- OpenPyXL.
+- Cloudflare Workers e D1.
+- PyInstaller.
+
+### Engenharia de software
+
+- Modelagem e evolução de banco de dados.
+- Regras de negócio e consistência transacional.
+- Tratamento de concorrência.
+- Arquitetura multiempresa.
+- Controle de acesso e princípio do menor privilégio.
+- Separação entre configuração e código.
+- Tratamento de erros e validação de regressões.
+- Evolução incremental de produto.
+- Empacotamento e distribuição de aplicações Windows.
+
+### Visão de produto
+
+- Transformação de problemas operacionais em funcionalidades.
+- Refinamento contínuo da experiência de uso.
+- Priorização de confiabilidade e rastreabilidade.
+- Evolução do sistema a partir de necessidades reais de operação.
+
+---
+
+## Status do projeto
+
+**Projeto autoral em evolução contínua**, desenvolvido com foco em cenários reais de gestão e controle de estoque.
+
+O Boxio é utilizado neste portfólio para demonstrar capacidade de analisar um problema, estruturar uma solução, tomar decisões arquiteturais e evoluir uma aplicação até um produto utilizável.
+
+---
+
+## Código-fonte e licença
+
+O **Boxio** é um software autoral com utilização comercial.
+
+Este repositório público contém apenas documentação, materiais de arquitetura e imagens de demonstração.
+
+O código-fonte completo não é disponibilizado publicamente e não está autorizado para cópia, redistribuição ou reutilização sem permissão expressa do autor.
+
+---
+
+## Autor
+
+Desenvolvido por **Sulivan Batista dos Santos**.
+
+Projeto apresentado como parte do portfólio profissional nas áreas de desenvolvimento de software, aplicações desktop, banco de dados, integração cloud e automação de processos.
+
